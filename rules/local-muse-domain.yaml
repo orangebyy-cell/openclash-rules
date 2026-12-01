@@ -12,3 +12,8 @@ payload:
 - DOMAIN-SUFFIX,fbcdn.net
 - DOMAIN-SUFFIX,fbsbx.com
 - DOMAIN,meta-api.arkoselabs.com
+- DOMAIN-SUFFIX,instagram.com
+- DOMAIN-KEYWORD,muse-spark
+- DOMAIN,production.museai.com
+- DOMAIN-SUFFIX,atmeta.com
+- DOMAIN-SUFFIX,llama.com
