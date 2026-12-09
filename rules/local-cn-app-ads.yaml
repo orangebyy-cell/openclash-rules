@@ -1,0 +1,10 @@
+# Derived from AWAvenue Ads Rule, Only.Ads, GPL-3.0
+# https://github.com/TG-Twilight/AWAvenue-Ads-Rule
+payload:
+- DOMAIN,ad-download.hismarttv.com
+- DOMAIN,ad.player.baidu.com
+- DOMAIN,adsebs.ximalaya.com
+- DOMAIN,adx.appsdk.com.cn
+- DOMAIN,api-access.pangolin-sdk-toutiao5.com
+- DOMAIN,bdad.123pan.cn
+- DOMAIN,img.adnyg.com.w.kunlungr.com
